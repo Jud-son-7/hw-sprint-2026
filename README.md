@@ -14,4 +14,4 @@
 | M04 | [m04/](m04/) | Not started |
 | M05 | [m05/](m05/) | Not started |
 | M06 | [m06/](m06/) | Not started |
-| Lane project (Computer Architecture) | [lane/](lane/) | Not started |
+| Lane project (ASIC Design) | [lane/](lane/) | Not started |
