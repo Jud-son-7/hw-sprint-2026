@@ -1,7 +1,7 @@
 # 30-Day Hardware Sprint (2026)
 
 **Name:** Tino Dambudzo
-**Lane:** Computer Architecture
+**Lane:** ASIC Design
 **Goal for Jan 31:** Learn hardware basics
 
 ## Modules
